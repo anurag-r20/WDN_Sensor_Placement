@@ -14,7 +14,7 @@ Each `<Name>_WDN` folder holds the network's EPANET file and three comma-separat
 
 ## Conversion
 
-Apulia, Fossolo, Kentucky (KY 1), Modena, Pescara and ZJ were converted by hand. The other networks were converted from their EPANET files with one rule, which keeps the whole physical network. Every junction, reservoir and tank is a node, and every pipe, pump and valve is an edge. Node IDs that are bare numbers get a `J-` (junction) or `T-` (reservoir or tank) prefix, as in the Modena files. A junction's consumption is its base demand, or the sum of its `[DEMANDS]` entries when it has any, and reservoirs and tanks have none. A few nodes have no coordinates in their EPANET file, so their X and Y are empty.
+Apulia, Fossolo, Kentucky (KY 1), Modena and ZJ were converted by hand. The other networks were converted from their EPANET files with one rule, which keeps the whole physical network. Every junction, reservoir and tank is a node, and every pipe, pump and valve is an edge. Node IDs that are bare numbers get a `J-` (junction) or `T-` (reservoir or tank) prefix, as in the Modena files. A junction's consumption is its base demand, or the sum of its `[DEMANDS]` entries when it has any, and reservoirs and tanks have none. A few nodes have no coordinates in their EPANET file, so their X and Y are empty.
 
 Seven of the database's EPANET files are in EPANET's binary project format rather than text. These are Exnet, Two-Loop, Modified FOWM and KYPIPE Examples 1, 2, 5 and 8. Their folders hold only the original file until it is exported from the EPANET app as a text `.inp` and converted.
 
