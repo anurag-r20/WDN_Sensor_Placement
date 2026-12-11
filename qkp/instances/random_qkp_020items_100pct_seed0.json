@@ -1,0 +1,1412 @@
+{
+  "Description": "Random quadratic knapsack instance with 20 items and 100% profit density, from the generator of Gallo, Hammer and Simeone (1980). Maximize sum_i p_ii x_i + sum_(i<j) p_ij x_i x_j subject to sum_i w_i x_i <= 463, with integer profits in [1, 100] and weights in [1, 50].",
+  "family": "random_qkp",
+  "sense": "maximize",
+  "values": [
+    92,
+    96,
+    99,
+    62,
+    38,
+    68,
+    19,
+    20,
+    62,
+    62,
+    40,
+    94,
+    33,
+    44,
+    21,
+    28,
+    14,
+    39,
+    75,
+    27
+  ],
+  "quadratic_values": [
+    {
+      "items": [
+        0,
+        1
+      ],
+      "value": 21
+    },
+    {
+      "items": [
+        0,
+        2
+      ],
+      "value": 35
+    },
+    {
+      "items": [
+        0,
+        3
+      ],
+      "value": 94
+    },
+    {
+      "items": [
+        0,
+        4
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        0,
+        5
+      ],
+      "value": 10
+    },
+    {
+      "items": [
+        0,
+        6
+      ],
+      "value": 15
+    },
+    {
+      "items": [
+        0,
+        7
+      ],
+      "value": 1
+    },
+    {
+      "items": [
+        0,
+        8
+      ],
+      "value": 94
+    },
+    {
+      "items": [
+        0,
+        9
+      ],
+      "value": 33
+    },
+    {
+      "items": [
+        0,
+        10
+      ],
+      "value": 54
+    },
+    {
+      "items": [
+        0,
+        11
+      ],
+      "value": 100
+    },
+    {
+      "items": [
+        0,
+        12
+      ],
+      "value": 84
+    },
+    {
+      "items": [
+        0,
+        13
+      ],
+      "value": 27
+    },
+    {
+      "items": [
+        0,
+        14
+      ],
+      "value": 38
+    },
+    {
+      "items": [
+        0,
+        15
+      ],
+      "value": 84
+    },
+    {
+      "items": [
+        0,
+        16
+      ],
+      "value": 50
+    },
+    {
+      "items": [
+        0,
+        17
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        0,
+        18
+      ],
+      "value": 95
+    },
+    {
+      "items": [
+        0,
+        19
+      ],
+      "value": 59
+    },
+    {
+      "items": [
+        1,
+        2
+      ],
+      "value": 62
+    },
+    {
+      "items": [
+        1,
+        3
+      ],
+      "value": 72
+    },
+    {
+      "items": [
+        1,
+        4
+      ],
+      "value": 86
+    },
+    {
+      "items": [
+        1,
+        5
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        1,
+        6
+      ],
+      "value": 54
+    },
+    {
+      "items": [
+        1,
+        7
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        1,
+        8
+      ],
+      "value": 67
+    },
+    {
+      "items": [
+        1,
+        9
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        1,
+        10
+      ],
+      "value": 46
+    },
+    {
+      "items": [
+        1,
+        11
+      ],
+      "value": 84
+    },
+    {
+      "items": [
+        1,
+        12
+      ],
+      "value": 28
+    },
+    {
+      "items": [
+        1,
+        13
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        1,
+        14
+      ],
+      "value": 12
+    },
+    {
+      "items": [
+        1,
+        15
+      ],
+      "value": 89
+    },
+    {
+      "items": [
+        1,
+        16
+      ],
+      "value": 35
+    },
+    {
+      "items": [
+        1,
+        17
+      ],
+      "value": 64
+    },
+    {
+      "items": [
+        1,
+        18
+      ],
+      "value": 15
+    },
+    {
+      "items": [
+        1,
+        19
+      ],
+      "value": 36
+    },
+    {
+      "items": [
+        2,
+        3
+      ],
+      "value": 23
+    },
+    {
+      "items": [
+        2,
+        4
+      ],
+      "value": 27
+    },
+    {
+      "items": [
+        2,
+        5
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        2,
+        6
+      ],
+      "value": 19
+    },
+    {
+      "items": [
+        2,
+        7
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        2,
+        8
+      ],
+      "value": 22
+    },
+    {
+      "items": [
+        2,
+        9
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        2,
+        10
+      ],
+      "value": 51
+    },
+    {
+      "items": [
+        2,
+        11
+      ],
+      "value": 54
+    },
+    {
+      "items": [
+        2,
+        12
+      ],
+      "value": 3
+    },
+    {
+      "items": [
+        2,
+        13
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        2,
+        14
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        2,
+        15
+      ],
+      "value": 77
+    },
+    {
+      "items": [
+        2,
+        16
+      ],
+      "value": 84
+    },
+    {
+      "items": [
+        2,
+        17
+      ],
+      "value": 11
+    },
+    {
+      "items": [
+        2,
+        18
+      ],
+      "value": 30
+    },
+    {
+      "items": [
+        2,
+        19
+      ],
+      "value": 63
+    },
+    {
+      "items": [
+        3,
+        4
+      ],
+      "value": 75
+    },
+    {
+      "items": [
+        3,
+        5
+      ],
+      "value": 70
+    },
+    {
+      "items": [
+        3,
+        6
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        3,
+        7
+      ],
+      "value": 59
+    },
+    {
+      "items": [
+        3,
+        8
+      ],
+      "value": 81
+    },
+    {
+      "items": [
+        3,
+        9
+      ],
+      "value": 74
+    },
+    {
+      "items": [
+        3,
+        10
+      ],
+      "value": 79
+    },
+    {
+      "items": [
+        3,
+        11
+      ],
+      "value": 53
+    },
+    {
+      "items": [
+        3,
+        12
+      ],
+      "value": 59
+    },
+    {
+      "items": [
+        3,
+        13
+      ],
+      "value": 47
+    },
+    {
+      "items": [
+        3,
+        14
+      ],
+      "value": 62
+    },
+    {
+      "items": [
+        3,
+        15
+      ],
+      "value": 29
+    },
+    {
+      "items": [
+        3,
+        16
+      ],
+      "value": 46
+    },
+    {
+      "items": [
+        3,
+        17
+      ],
+      "value": 23
+    },
+    {
+      "items": [
+        3,
+        18
+      ],
+      "value": 51
+    },
+    {
+      "items": [
+        3,
+        19
+      ],
+      "value": 70
+    },
+    {
+      "items": [
+        4,
+        5
+      ],
+      "value": 98
+    },
+    {
+      "items": [
+        4,
+        6
+      ],
+      "value": 3
+    },
+    {
+      "items": [
+        4,
+        7
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        4,
+        8
+      ],
+      "value": 30
+    },
+    {
+      "items": [
+        4,
+        9
+      ],
+      "value": 54
+    },
+    {
+      "items": [
+        4,
+        10
+      ],
+      "value": 9
+    },
+    {
+      "items": [
+        4,
+        11
+      ],
+      "value": 85
+    },
+    {
+      "items": [
+        4,
+        12
+      ],
+      "value": 88
+    },
+    {
+      "items": [
+        4,
+        13
+      ],
+      "value": 49
+    },
+    {
+      "items": [
+        4,
+        14
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        4,
+        15
+      ],
+      "value": 48
+    },
+    {
+      "items": [
+        4,
+        16
+      ],
+      "value": 73
+    },
+    {
+      "items": [
+        4,
+        17
+      ],
+      "value": 26
+    },
+    {
+      "items": [
+        4,
+        18
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        4,
+        19
+      ],
+      "value": 16
+    },
+    {
+      "items": [
+        5,
+        6
+      ],
+      "value": 28
+    },
+    {
+      "items": [
+        5,
+        7
+      ],
+      "value": 37
+    },
+    {
+      "items": [
+        5,
+        8
+      ],
+      "value": 38
+    },
+    {
+      "items": [
+        5,
+        9
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        5,
+        10
+      ],
+      "value": 59
+    },
+    {
+      "items": [
+        5,
+        11
+      ],
+      "value": 57
+    },
+    {
+      "items": [
+        5,
+        12
+      ],
+      "value": 7
+    },
+    {
+      "items": [
+        5,
+        13
+      ],
+      "value": 94
+    },
+    {
+      "items": [
+        5,
+        14
+      ],
+      "value": 86
+    },
+    {
+      "items": [
+        5,
+        15
+      ],
+      "value": 39
+    },
+    {
+      "items": [
+        5,
+        16
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        5,
+        17
+      ],
+      "value": 17
+    },
+    {
+      "items": [
+        5,
+        18
+      ],
+      "value": 64
+    },
+    {
+      "items": [
+        5,
+        19
+      ],
+      "value": 88
+    },
+    {
+      "items": [
+        6,
+        7
+      ],
+      "value": 64
+    },
+    {
+      "items": [
+        6,
+        8
+      ],
+      "value": 6
+    },
+    {
+      "items": [
+        6,
+        9
+      ],
+      "value": 79
+    },
+    {
+      "items": [
+        6,
+        10
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        6,
+        11
+      ],
+      "value": 61
+    },
+    {
+      "items": [
+        6,
+        12
+      ],
+      "value": 64
+    },
+    {
+      "items": [
+        6,
+        13
+      ],
+      "value": 20
+    },
+    {
+      "items": [
+        6,
+        14
+      ],
+      "value": 41
+    },
+    {
+      "items": [
+        6,
+        15
+      ],
+      "value": 12
+    },
+    {
+      "items": [
+        6,
+        16
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        6,
+        17
+      ],
+      "value": 51
+    },
+    {
+      "items": [
+        6,
+        18
+      ],
+      "value": 15
+    },
+    {
+      "items": [
+        6,
+        19
+      ],
+      "value": 82
+    },
+    {
+      "items": [
+        7,
+        8
+      ],
+      "value": 46
+    },
+    {
+      "items": [
+        7,
+        9
+      ],
+      "value": 7
+    },
+    {
+      "items": [
+        7,
+        10
+      ],
+      "value": 75
+    },
+    {
+      "items": [
+        7,
+        11
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        7,
+        12
+      ],
+      "value": 71
+    },
+    {
+      "items": [
+        7,
+        13
+      ],
+      "value": 83
+    },
+    {
+      "items": [
+        7,
+        14
+      ],
+      "value": 81
+    },
+    {
+      "items": [
+        7,
+        15
+      ],
+      "value": 40
+    },
+    {
+      "items": [
+        7,
+        16
+      ],
+      "value": 45
+    },
+    {
+      "items": [
+        7,
+        17
+      ],
+      "value": 30
+    },
+    {
+      "items": [
+        7,
+        18
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        7,
+        19
+      ],
+      "value": 28
+    },
+    {
+      "items": [
+        8,
+        9
+      ],
+      "value": 64
+    },
+    {
+      "items": [
+        8,
+        10
+      ],
+      "value": 87
+    },
+    {
+      "items": [
+        8,
+        11
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        8,
+        12
+      ],
+      "value": 60
+    },
+    {
+      "items": [
+        8,
+        13
+      ],
+      "value": 56
+    },
+    {
+      "items": [
+        8,
+        14
+      ],
+      "value": 6
+    },
+    {
+      "items": [
+        8,
+        15
+      ],
+      "value": 39
+    },
+    {
+      "items": [
+        8,
+        16
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        8,
+        17
+      ],
+      "value": 63
+    },
+    {
+      "items": [
+        8,
+        18
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        8,
+        19
+      ],
+      "value": 60
+    },
+    {
+      "items": [
+        9,
+        10
+      ],
+      "value": 89
+    },
+    {
+      "items": [
+        9,
+        11
+      ],
+      "value": 39
+    },
+    {
+      "items": [
+        9,
+        12
+      ],
+      "value": 43
+    },
+    {
+      "items": [
+        9,
+        13
+      ],
+      "value": 57
+    },
+    {
+      "items": [
+        9,
+        14
+      ],
+      "value": 56
+    },
+    {
+      "items": [
+        9,
+        15
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        9,
+        16
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        9,
+        17
+      ],
+      "value": 43
+    },
+    {
+      "items": [
+        9,
+        18
+      ],
+      "value": 22
+    },
+    {
+      "items": [
+        9,
+        19
+      ],
+      "value": 85
+    },
+    {
+      "items": [
+        10,
+        11
+      ],
+      "value": 49
+    },
+    {
+      "items": [
+        10,
+        12
+      ],
+      "value": 24
+    },
+    {
+      "items": [
+        10,
+        13
+      ],
+      "value": 19
+    },
+    {
+      "items": [
+        10,
+        14
+      ],
+      "value": 93
+    },
+    {
+      "items": [
+        10,
+        15
+      ],
+      "value": 98
+    },
+    {
+      "items": [
+        10,
+        16
+      ],
+      "value": 51
+    },
+    {
+      "items": [
+        10,
+        17
+      ],
+      "value": 90
+    },
+    {
+      "items": [
+        10,
+        18
+      ],
+      "value": 49
+    },
+    {
+      "items": [
+        10,
+        19
+      ],
+      "value": 97
+    },
+    {
+      "items": [
+        11,
+        12
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        11,
+        13
+      ],
+      "value": 44
+    },
+    {
+      "items": [
+        11,
+        14
+      ],
+      "value": 21
+    },
+    {
+      "items": [
+        11,
+        15
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        11,
+        16
+      ],
+      "value": 60
+    },
+    {
+      "items": [
+        11,
+        17
+      ],
+      "value": 51
+    },
+    {
+      "items": [
+        11,
+        18
+      ],
+      "value": 66
+    },
+    {
+      "items": [
+        11,
+        19
+      ],
+      "value": 19
+    },
+    {
+      "items": [
+        12,
+        13
+      ],
+      "value": 62
+    },
+    {
+      "items": [
+        12,
+        14
+      ],
+      "value": 21
+    },
+    {
+      "items": [
+        12,
+        15
+      ],
+      "value": 33
+    },
+    {
+      "items": [
+        12,
+        16
+      ],
+      "value": 63
+    },
+    {
+      "items": [
+        12,
+        17
+      ],
+      "value": 72
+    },
+    {
+      "items": [
+        12,
+        18
+      ],
+      "value": 65
+    },
+    {
+      "items": [
+        12,
+        19
+      ],
+      "value": 49
+    },
+    {
+      "items": [
+        13,
+        14
+      ],
+      "value": 45
+    },
+    {
+      "items": [
+        13,
+        15
+      ],
+      "value": 52
+    },
+    {
+      "items": [
+        13,
+        16
+      ],
+      "value": 1
+    },
+    {
+      "items": [
+        13,
+        17
+      ],
+      "value": 20
+    },
+    {
+      "items": [
+        13,
+        18
+      ],
+      "value": 9
+    },
+    {
+      "items": [
+        13,
+        19
+      ],
+      "value": 78
+    },
+    {
+      "items": [
+        14,
+        15
+      ],
+      "value": 74
+    },
+    {
+      "items": [
+        14,
+        16
+      ],
+      "value": 73
+    },
+    {
+      "items": [
+        14,
+        17
+      ],
+      "value": 57
+    },
+    {
+      "items": [
+        14,
+        18
+      ],
+      "value": 100
+    },
+    {
+      "items": [
+        14,
+        19
+      ],
+      "value": 90
+    },
+    {
+      "items": [
+        15,
+        16
+      ],
+      "value": 56
+    },
+    {
+      "items": [
+        15,
+        17
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        15,
+        18
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        15,
+        19
+      ],
+      "value": 57
+    },
+    {
+      "items": [
+        16,
+        17
+      ],
+      "value": 81
+    },
+    {
+      "items": [
+        16,
+        18
+      ],
+      "value": 25
+    },
+    {
+      "items": [
+        16,
+        19
+      ],
+      "value": 3
+    },
+    {
+      "items": [
+        17,
+        18
+      ],
+      "value": 36
+    },
+    {
+      "items": [
+        17,
+        19
+      ],
+      "value": 62
+    },
+    {
+      "items": [
+        18,
+        19
+      ],
+      "value": 33
+    }
+  ],
+  "constant": 0,
+  "weights": [
+    32,
+    1,
+    19,
+    37,
+    49,
+    34,
+    7,
+    33,
+    36,
+    35,
+    7,
+    30,
+    20,
+    6,
+    50,
+    34,
+    43,
+    1,
+    21,
+    10
+  ],
+  "capacity": 463,
+  "num_items": 20,
+  "generator": {
+    "module": "qkp.random_qkp_generation",
+    "num_items": 20,
+    "density": 100,
+    "seed": 0
+  },
+  "optimal_objective": 10028.0,
+  "optimal_solution": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19
+  ]
+}

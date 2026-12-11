@@ -1,0 +1,416 @@
+{
+  "Description": "Random quadratic knapsack instance with 20 items and 25% profit density, from the generator of Gallo, Hammer and Simeone (1980). Maximize sum_i p_ii x_i + sum_(i<j) p_ij x_i x_j subject to sum_i w_i x_i <= 167, with integer profits in [1, 100] and weights in [1, 50].",
+  "family": "random_qkp",
+  "sense": "maximize",
+  "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0,
+    57,
+    0,
+    93,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "quadratic_values": [
+    {
+      "items": [
+        0,
+        2
+      ],
+      "value": 71
+    },
+    {
+      "items": [
+        0,
+        9
+      ],
+      "value": 72
+    },
+    {
+      "items": [
+        0,
+        16
+      ],
+      "value": 19
+    },
+    {
+      "items": [
+        0,
+        18
+      ],
+      "value": 14
+    },
+    {
+      "items": [
+        1,
+        8
+      ],
+      "value": 56
+    },
+    {
+      "items": [
+        1,
+        11
+      ],
+      "value": 21
+    },
+    {
+      "items": [
+        1,
+        16
+      ],
+      "value": 41
+    },
+    {
+      "items": [
+        1,
+        19
+      ],
+      "value": 5
+    },
+    {
+      "items": [
+        2,
+        8
+      ],
+      "value": 29
+    },
+    {
+      "items": [
+        2,
+        12
+      ],
+      "value": 50
+    },
+    {
+      "items": [
+        2,
+        14
+      ],
+      "value": 72
+    },
+    {
+      "items": [
+        2,
+        15
+      ],
+      "value": 40
+    },
+    {
+      "items": [
+        3,
+        6
+      ],
+      "value": 28
+    },
+    {
+      "items": [
+        3,
+        10
+      ],
+      "value": 4
+    },
+    {
+      "items": [
+        3,
+        15
+      ],
+      "value": 20
+    },
+    {
+      "items": [
+        4,
+        5
+      ],
+      "value": 58
+    },
+    {
+      "items": [
+        4,
+        7
+      ],
+      "value": 14
+    },
+    {
+      "items": [
+        4,
+        11
+      ],
+      "value": 56
+    },
+    {
+      "items": [
+        4,
+        13
+      ],
+      "value": 43
+    },
+    {
+      "items": [
+        4,
+        16
+      ],
+      "value": 63
+    },
+    {
+      "items": [
+        5,
+        7
+      ],
+      "value": 76
+    },
+    {
+      "items": [
+        5,
+        9
+      ],
+      "value": 32
+    },
+    {
+      "items": [
+        5,
+        11
+      ],
+      "value": 37
+    },
+    {
+      "items": [
+        5,
+        15
+      ],
+      "value": 93
+    },
+    {
+      "items": [
+        6,
+        7
+      ],
+      "value": 97
+    },
+    {
+      "items": [
+        7,
+        9
+      ],
+      "value": 89
+    },
+    {
+      "items": [
+        7,
+        14
+      ],
+      "value": 69
+    },
+    {
+      "items": [
+        7,
+        16
+      ],
+      "value": 31
+    },
+    {
+      "items": [
+        7,
+        18
+      ],
+      "value": 75
+    },
+    {
+      "items": [
+        8,
+        16
+      ],
+      "value": 63
+    },
+    {
+      "items": [
+        9,
+        14
+      ],
+      "value": 99
+    },
+    {
+      "items": [
+        9,
+        18
+      ],
+      "value": 97
+    },
+    {
+      "items": [
+        9,
+        19
+      ],
+      "value": 68
+    },
+    {
+      "items": [
+        10,
+        16
+      ],
+      "value": 62
+    },
+    {
+      "items": [
+        10,
+        17
+      ],
+      "value": 36
+    },
+    {
+      "items": [
+        11,
+        19
+      ],
+      "value": 49
+    },
+    {
+      "items": [
+        12,
+        14
+      ],
+      "value": 67
+    },
+    {
+      "items": [
+        12,
+        16
+      ],
+      "value": 23
+    },
+    {
+      "items": [
+        12,
+        17
+      ],
+      "value": 42
+    },
+    {
+      "items": [
+        12,
+        18
+      ],
+      "value": 86
+    },
+    {
+      "items": [
+        13,
+        15
+      ],
+      "value": 100
+    },
+    {
+      "items": [
+        13,
+        18
+      ],
+      "value": 34
+    },
+    {
+      "items": [
+        13,
+        19
+      ],
+      "value": 83
+    },
+    {
+      "items": [
+        14,
+        18
+      ],
+      "value": 70
+    },
+    {
+      "items": [
+        14,
+        19
+      ],
+      "value": 10
+    },
+    {
+      "items": [
+        15,
+        18
+      ],
+      "value": 29
+    },
+    {
+      "items": [
+        15,
+        19
+      ],
+      "value": 8
+    },
+    {
+      "items": [
+        16,
+        17
+      ],
+      "value": 50
+    },
+    {
+      "items": [
+        17,
+        19
+      ],
+      "value": 36
+    }
+  ],
+  "constant": 0,
+  "weights": [
+    21,
+    12,
+    49,
+    2,
+    37,
+    39,
+    22,
+    48,
+    50,
+    12,
+    10,
+    9,
+    6,
+    18,
+    12,
+    5,
+    27,
+    33,
+    42,
+    19
+  ],
+  "capacity": 167,
+  "num_items": 20,
+  "generator": {
+    "module": "qkp.random_qkp_generation",
+    "num_items": 20,
+    "density": 25,
+    "seed": 1
+  },
+  "optimal_objective": 1007.0,
+  "optimal_solution": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19
+  ]
+}

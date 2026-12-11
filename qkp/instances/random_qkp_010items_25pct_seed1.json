@@ -1,0 +1,108 @@
+{
+  "Description": "Random quadratic knapsack instance with 10 items and 25% profit density, from the generator of Gallo, Hammer and Simeone (1980). Maximize sum_i p_ii x_i + sum_(i<j) p_ij x_i x_j subject to sum_i w_i x_i <= 269, with integer profits in [1, 100] and weights in [1, 50].",
+  "family": "random_qkp",
+  "sense": "maximize",
+  "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    21,
+    89,
+    0,
+    0,
+    0
+  ],
+  "quadratic_values": [
+    {
+      "items": [
+        0,
+        2
+      ],
+      "value": 16
+    },
+    {
+      "items": [
+        0,
+        9
+      ],
+      "value": 82
+    },
+    {
+      "items": [
+        1,
+        6
+      ],
+      "value": 76
+    },
+    {
+      "items": [
+        1,
+        8
+      ],
+      "value": 8
+    },
+    {
+      "items": [
+        2,
+        8
+      ],
+      "value": 18
+    },
+    {
+      "items": [
+        3,
+        6
+      ],
+      "value": 48
+    },
+    {
+      "items": [
+        3,
+        9
+      ],
+      "value": 46
+    },
+    {
+      "items": [
+        4,
+        8
+      ],
+      "value": 29
+    }
+  ],
+  "constant": 0,
+  "weights": [
+    5,
+    49,
+    25,
+    21,
+    37,
+    15,
+    32,
+    43,
+    41,
+    7
+  ],
+  "capacity": 269,
+  "num_items": 10,
+  "generator": {
+    "module": "qkp.random_qkp_generation",
+    "num_items": 10,
+    "density": 25,
+    "seed": 1
+  },
+  "optimal_objective": 433.0,
+  "optimal_solution": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ]
+}
